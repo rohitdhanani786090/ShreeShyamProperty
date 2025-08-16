@@ -1,0 +1,522 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shree Shyam Property - Your Dreams, Our Foundation</title>
+    <link rel="stylesheet" href="style.css">
+    <meta name="description" content="Leading real estate company providing premium residential and commercial properties with expert guidance and exceptional service.">
+</head>
+<body>
+    <!-- Loading Screen -->
+    <div id="loadingScreen" class="loading-screen">
+        <div class="loader">
+            <div class="loader-text">Shree Shyam Property</div>
+            <div class="loader-bar">
+                <div class="loader-progress"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Floating Particles Background -->
+    <div class="particles-container">
+        <div class="particle"></div>
+        <div class="particle"></div>
+        <div class="particle"></div>
+        <div class="particle"></div>
+        <div class="particle"></div>
+        <div class="particle"></div>
+    </div>
+
+    <!-- Header -->
+    <header class="header" id="header">
+        <nav class="nav container">
+            <div class="nav-brand">
+                <img src="https://images.unsplash.com/photo-1560518883-ce09059eeffa?w=50" alt="Logo" class="logo">
+                <span class="brand-text">Shree Shyam Property</span>
+            </div>
+            <ul class="nav-menu" id="navMenu">
+                <li class="nav-item"><a href="#home" class="nav-link active">Home</a></li>
+                <li class="nav-item"><a href="#properties" class="nav-link">Properties</a></li>
+                <li class="nav-item"><a href="#services" class="nav-link">Services</a></li>
+                <li class="nav-item"><a href="#about" class="nav-link">About</a></li>
+                <li class="nav-item"><a href="#contact" class="nav-link">Contact</a></li>
+                <li class="nav-item"><button class="btn btn--primary nav-cta">Get Started</button></li>
+            </ul>
+            <div class="nav-toggle" id="navToggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-bg"></div>
+        <div class="hero-content container">
+            <div class="hero-text">
+                <h1 class="hero-title">
+                    <span class="typing-text" data-text="Find Your Dream Property"></span>
+                </h1>
+                <p class="hero-subtitle">Your Dreams, Our Foundation - Discover premium properties with expert guidance</p>
+                <div class="hero-buttons">
+                    <button class="btn btn--primary btn--lg hero-btn" id="exploreBtn">
+                        <span>Explore Properties</span>
+                        <div class="btn-ripple"></div>
+                    </button>
+                    <button class="btn btn--outline btn--lg hero-btn" id="virtualTourBtn">
+                        <span>Virtual Tour</span>
+                        <div class="btn-ripple"></div>
+                    </button>
+                </div>
+            </div>
+            <div class="hero-stats">
+                <div class="stat-item">
+                    <span class="stat-number" data-target="500">0</span>
+                    <span class="stat-label">Properties Sold</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number" data-target="1000">0</span>
+                    <span class="stat-label">Happy Clients</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number" data-target="15">0</span>
+                    <span class="stat-label">Years Experience</span>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <div class="scroll-arrow"></div>
+        </div>
+    </section>
+
+    <!-- Search Bar -->
+    <section class="search-section">
+        <div class="container">
+            <div class="search-card">
+                <div class="search-tabs">
+                    <button class="search-tab active" data-tab="buy">Buy</button>
+                    <button class="search-tab" data-tab="rent">Rent</button>
+                    <button class="search-tab" data-tab="sell">Sell</button>
+                </div>
+                <div class="search-form">
+                    <div class="form-group">
+                        <label class="form-label">Location</label>
+                        <select class="form-control" id="locationFilter">
+                            <option value="">All Locations</option>
+                            <option value="Banjara Hills">Banjara Hills</option>
+                            <option value="Gachibowli">Gachibowli</option>
+                            <option value="HITEC City">HITEC City</option>
+                            <option value="Jubilee Hills">Jubilee Hills</option>
+                            <option value="Film Nagar">Film Nagar</option>
+                            <option value="Kukatpally">Kukatpally</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label">Property Type</label>
+                        <select class="form-control" id="typeFilter">
+                            <option value="">All Types</option>
+                            <option value="Villa">Villa</option>
+                            <option value="Apartment">Apartment</option>
+                            <option value="House">House</option>
+                            <option value="Commercial">Commercial</option>
+                            <option value="Penthouse">Penthouse</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label">Budget Range</label>
+                        <select class="form-control" id="priceFilter">
+                            <option value="">Any Price</option>
+                            <option value="0-5000000">Under ₹50 Lakh</option>
+                            <option value="5000000-10000000">₹50L - ₹1Cr</option>
+                            <option value="10000000-25000000">₹1Cr - ₹2.5Cr</option>
+                            <option value="25000000-99999999">Above ₹2.5Cr</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label">Bedrooms</label>
+                        <select class="form-control" id="bedroomsFilter">
+                            <option value="">Any</option>
+                            <option value="1">1 BHK</option>
+                            <option value="2">2 BHK</option>
+                            <option value="3">3 BHK</option>
+                            <option value="4">4+ BHK</option>
+                        </select>
+                    </div>
+                    <button class="btn btn--primary search-btn" id="searchBtn">
+                        <span>Search Properties</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Properties Section -->
+    <section id="properties" class="properties-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Featured Properties</h2>
+                <p class="section-subtitle">Discover our handpicked selection of premium properties</p>
+                <div class="view-toggle">
+                    <button class="view-btn active" data-view="grid">Grid</button>
+                    <button class="view-btn" data-view="list">List</button>
+                </div>
+            </div>
+            
+            <div class="properties-filters">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="Villa">Villas</button>
+                <button class="filter-btn" data-filter="Apartment">Apartments</button>
+                <button class="filter-btn" data-filter="House">Houses</button>
+                <button class="filter-btn" data-filter="Commercial">Commercial</button>
+            </div>
+
+            <div class="properties-grid" id="propertiesGrid">
+                <!-- Properties will be dynamically loaded here -->
+            </div>
+
+            <div class="load-more-section">
+                <button class="btn btn--outline" id="loadMoreBtn">Load More Properties</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Calculator Section -->
+    <section class="calculator-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Property Calculator</h2>
+                <p class="section-subtitle">Plan your investment with our smart calculators</p>
+            </div>
+            
+            <div class="calculator-tabs">
+                <button class="calc-tab active" data-calc="emi">EMI Calculator</button>
+                <button class="calc-tab" data-calc="affordability">Affordability</button>
+                <button class="calc-tab" data-calc="roi">ROI Calculator</button>
+            </div>
+
+            <div class="calculator-content">
+                <!-- EMI Calculator -->
+                <div class="calc-panel active" id="emiCalc">
+                    <div class="calc-form">
+                        <div class="form-group">
+                            <label class="form-label">Loan Amount (₹)</label>
+                            <input type="number" class="form-control" id="loanAmount" value="5000000" min="100000" step="100000">
+                        </div>
+                        <div class="form-group">
+                            <label class="form-label">Interest Rate (%)</label>
+                            <input type="number" class="form-control" id="interestRate" value="8.5" min="1" max="20" step="0.1">
+                        </div>
+                        <div class="form-group">
+                            <label class="form-label">Loan Tenure (Years)</label>
+                            <input type="number" class="form-control" id="loanTenure" value="20" min="1" max="30">
+                        </div>
+                        <button class="btn btn--primary" id="calculateEmi">Calculate EMI</button>
+                    </div>
+                    <div class="calc-result">
+                        <div class="result-card">
+                            <h3>Monthly EMI</h3>
+                            <div class="result-value" id="emiAmount">₹41,822</div>
+                        </div>
+                        <div class="result-card">
+                            <h3>Total Interest</h3>
+                            <div class="result-value" id="totalInterest">₹50,37,280</div>
+                        </div>
+                        <div class="result-card">
+                            <h3>Total Amount</h3>
+                            <div class="result-value" id="totalAmount">₹1,00,37,280</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Affordability Calculator -->
+                <div class="calc-panel" id="affordabilityCalc">
+                    <div class="calc-form">
+                        <div class="form-group">
+                            <label class="form-label">Monthly Income (₹)</label>
+                            <input type="number" class="form-control" id="monthlyIncome" value="100000" min="10000" step="5000">
+                        </div>
+                        <div class="form-group">
+                            <label class="form-label">Monthly Expenses (₹)</label>
+                            <input type="number" class="form-control" id="monthlyExpenses" value="40000" min="0" step="1000">
+                        </div>
+                        <div class="form-group">
+                            <label class="form-label">Down Payment (₹)</label>
+                            <input type="number" class="form-control" id="downPayment" value="1000000" min="0" step="50000">
+                        </div>
+                        <button class="btn btn--primary" id="calculateAffordability">Calculate</button>
+                    </div>
+                    <div class="calc-result">
+                        <div class="result-card">
+                            <h3>Maximum Property Value</h3>
+                            <div class="result-value" id="maxProperty">₹85,00,000</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- ROI Calculator -->
+                <div class="calc-panel" id="roiCalc">
+                    <div class="calc-form">
+                        <div class="form-group">
+                            <label class="form-label">Property Value (₹)</label>
+                            <input type="number" class="form-control" id="propertyValue" value="5000000" min="100000" step="100000">
+                        </div>
+                        <div class="form-group">
+                            <label class="form-label">Monthly Rent (₹)</label>
+                            <input type="number" class="form-control" id="monthlyRent" value="25000" min="1000" step="1000">
+                        </div>
+                        <div class="form-group">
+                            <label class="form-label">Annual Appreciation (%)</label>
+                            <input type="number" class="form-control" id="appreciation" value="8" min="0" max="20" step="0.5">
+                        </div>
+                        <button class="btn btn--primary" id="calculateRoi">Calculate ROI</button>
+                    </div>
+                    <div class="calc-result">
+                        <div class="result-card">
+                            <h3>Annual Rental Yield</h3>
+                            <div class="result-value" id="rentalYield">6%</div>
+                        </div>
+                        <div class="result-card">
+                            <h3>Total Annual Return</h3>
+                            <div class="result-value" id="totalReturn">14%</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="services-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Our Services</h2>
+                <p class="section-subtitle">Comprehensive real estate solutions for all your needs</p>
+            </div>
+            
+            <div class="services-grid" id="servicesGrid">
+                <!-- Services will be dynamically loaded -->
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about-section">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-text">
+                    <h2 class="section-title">About Shree Shyam Property</h2>
+                    <p class="about-description">
+                        With over 15 years of excellence in real estate, Shree Shyam Property has been the trusted partner 
+                        for thousands of families in finding their dream homes. Our commitment to transparency, integrity, 
+                        and customer satisfaction has made us a leading name in the industry.
+                    </p>
+                    <div class="about-features">
+                        <div class="feature-item">
+                            <div class="feature-icon">🏆</div>
+                            <div class="feature-text">Award-winning service</div>
+                        </div>
+                        <div class="feature-item">
+                            <div class="feature-icon">🤝</div>
+                            <div class="feature-text">Trusted by 1000+ clients</div>
+                        </div>
+                        <div class="feature-item">
+                            <div class="feature-icon">📍</div>
+                            <div class="feature-text">Prime locations</div>
+                        </div>
+                        <div class="feature-item">
+                            <div class="feature-icon">⚡</div>
+                            <div class="feature-text">Quick processes</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="team-section">
+                    <h3 class="team-title">Meet Our Team</h3>
+                    <div class="team-grid" id="teamGrid">
+                        <!-- Team members will be dynamically loaded -->
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">What Our Clients Say</h2>
+                <p class="section-subtitle">Real experiences from satisfied customers</p>
+            </div>
+            
+            <div class="testimonials-carousel">
+                <div class="testimonial-track" id="testimonialTrack">
+                    <!-- Testimonials will be dynamically loaded -->
+                </div>
+                <div class="carousel-controls">
+                    <button class="carousel-btn prev" id="testimonialPrev">‹</button>
+                    <button class="carousel-btn next" id="testimonialNext">›</button>
+                </div>
+                <div class="carousel-dots" id="testimonialDots"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Get In Touch</h2>
+                <p class="section-subtitle">Ready to find your dream property? Let's talk!</p>
+            </div>
+            
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="contact-card">
+                        <div class="contact-icon">📞</div>
+                        <h3>Call Us</h3>
+                        <p>+91 98765 43210</p>
+                    </div>
+                    <div class="contact-card">
+                        <div class="contact-icon">✉️</div>
+                        <h3>Email Us</h3>
+                        <p>info@shreeshyamproperty.com</p>
+                    </div>
+                    <div class="contact-card">
+                        <div class="contact-icon">📍</div>
+                        <h3>Visit Us</h3>
+                        <p>123 Business District, Metro City, India</p>
+                    </div>
+                </div>
+                
+                <form class="contact-form" id="contactForm">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label class="form-label">Name *</label>
+                            <input type="text" class="form-control" id="contactName" required>
+                        </div>
+                        <div class="form-group">
+                            <label class="form-label">Phone *</label>
+                            <input type="tel" class="form-control" id="contactPhone" required>
+                        </div>
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label class="form-label">Email *</label>
+                            <input type="email" class="form-control" id="contactEmail" required>
+                        </div>
+                        <div class="form-group">
+                            <label class="form-label">Interest</label>
+                            <select class="form-control" id="contactInterest">
+                                <option value="buying">Buying</option>
+                                <option value="selling">Selling</option>
+                                <option value="renting">Renting</option>
+                                <option value="investment">Investment</option>
+                            </select>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label">Message</label>
+                        <textarea class="form-control" id="contactMessage" rows="4" placeholder="Tell us about your requirements..."></textarea>
+                    </div>
+                    <button type="submit" class="btn btn--primary btn--full-width">
+                        <span>Send Message</span>
+                        <div class="btn-ripple"></div>
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="footer-brand">
+                        <img src="https://images.unsplash.com/photo-1560518883-ce09059eeffa?w=50" alt="Logo" class="footer-logo">
+                        <h3>Shree Shyam Property</h3>
+                    </div>
+                    <p class="footer-desc">Your trusted partner in real estate for over 15 years. Making dreams come true, one property at a time.</p>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#properties">Properties</a></li>
+                        <li><a href="#services">Services</a></li>
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Services</h4>
+                    <ul class="footer-links">
+                        <li><a href="#">Property Buying</a></li>
+                        <li><a href="#">Property Selling</a></li>
+                        <li><a href="#">Rental Services</a></li>
+                        <li><a href="#">Legal Assistance</a></li>
+                        <li><a href="#">Investment Advisory</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Contact Info</h4>
+                    <div class="footer-contact">
+                        <p>📞 +91 98765 43210</p>
+                        <p>✉️ info@shreeshyamproperty.com</p>
+                        <p>📍 123 Business District, Metro City, India</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2025 Shree Shyam Property. All rights reserved.</p>
+                <p>Made with ❤️ for your dream home</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scroll to Top Button -->
+    <button class="scroll-top" id="scrollTop">
+        <span>↑</span>
+    </button>
+
+    <!-- Chat Widget -->
+    <div class="chat-widget" id="chatWidget">
+        <div class="chat-bubble">
+            <span>💬</span>
+        </div>
+        <div class="chat-popup hidden" id="chatPopup">
+            <div class="chat-header">
+                <h3>Live Chat</h3>
+                <button class="chat-close" id="chatClose">×</button>
+            </div>
+            <div class="chat-body">
+                <div class="chat-message bot">
+                    <p>Hello! How can I help you find your dream property today?</p>
+                </div>
+            </div>
+            <div class="chat-input">
+                <input type="text" placeholder="Type your message..." id="chatInput">
+                <button class="chat-send" id="chatSend">Send</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Property Modal -->
+    <div class="modal hidden" id="propertyModal">
+        <div class="modal-content">
+            <button class="modal-close" id="modalClose">×</button>
+            <div class="modal-body" id="modalBody">
+                <!-- Property details will be loaded here -->
+            </div>
+        </div>
+    </div>
+
+    <!-- JavaScript -->
+    <script src="app.js"></script>
+</body>
+</html>
